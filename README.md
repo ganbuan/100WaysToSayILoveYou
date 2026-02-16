@@ -1,5 +1,6 @@
 ﻿# 100 Ways to Say I Love You
 Picture this: 
+
 It's Valentine's Day, and you're writing a romantic note to partner with the bouquet of roses you've just bought. If you're like me, you know what to say but just can't find the right words. Thankfully, many reknowned writers and poets in history have written extensively about love, with much better prose.
 
 This simple API returns a random quote about love from a repository of a hundred hand-picked lines from classical literature, poetry, contemporary novels, and songs.
@@ -9,6 +10,7 @@ Inspired by [no-as-a-service](https://github.com/hotheadhacker/no-as-a-service).
 ## Installation & Running Locally
 ### Prerequisites
 - [Docker](https://www.docker.com/get-started)
+
 Or for local development:
 - [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 
